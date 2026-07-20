@@ -1,0 +1,24 @@
+name: cef
+channels:
+  - conda-forge
+  - defaults
+# Versions pinned to the environment used for the manuscript (RHPC, linux-64).
+dependencies:
+  - python=3.11.15
+  - numpy=2.4.6
+  - pandas=3.0.3
+  - scipy=1.17.1
+  - scikit-learn=1.9.0
+  - scikit-image=0.26.0
+  - simpleitk=2.5.5
+  - tqdm=4.67.3
+  # R runtime + the packages compute_tdp.R depends on
+  - r-base=4.5.3
+  - r-argparse=2.3.1
+  - r-glue=1.8.1
+  - r-rnifti=1.9.0
+  - pip
+  - pip:
+      - -e .
+# ARIbrain is not on conda-forge; install it from GitHub after activating the env:
+#   Rscript -e 'install.packages("remotes", repos="https://cloud.r-project.org"); remotes::install_github("wdweeda/ARIbrain")'

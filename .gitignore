@@ -1,0 +1,36 @@
+# Data — exclude contents but keep directory structure
+data/scan_pairs/*
+data/ecdfs/*
+data/results/*
+!data/scan_pairs/.gitkeep
+!data/ecdfs/.gitkeep
+!data/results/.gitkeep
+
+# RHPC
+sbatch/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Pycharm
+.idea/
+
+# Env
+.env
+*.env
+
+# OS
+.DS_Store
